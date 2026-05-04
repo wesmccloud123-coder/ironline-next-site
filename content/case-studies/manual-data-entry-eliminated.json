@@ -1,0 +1,17 @@
+{
+  "slug": "manual-data-entry-eliminated",
+  "title": "14 hours of manual data entry eliminated per week",
+  "category": "Systems Integration",
+  "summary": "A 30-person professional services firm was manually re-entering project data between their CRM, project management tool, and billing system — multiple times a week, on every new engagement.",
+  "tags": ["Integration", "Admin Reduction", "Workflow Cleanup"],
+  "problem_title": "Copy-paste work across three systems",
+  "problem": "Every new project triggered a cascade of copy-paste tasks across 3 platforms. Errors were common. Billing was delayed. Staff were spending meaningful time on work that should never require a human.",
+  "change_title": "Custom integration layer",
+  "change": "IronLine connected the three platforms with a custom integration layer. New projects now flow automatically from CRM to project management to invoicing with no manual touchpoints.",
+  "outcome_title": "Less admin, faster billing",
+  "outcome": "14 hours of admin eliminated per week. Billing cycle shortened by 4 days. Zero data entry errors in the 60 days post-launch.",
+  "details": [
+    "The fix reduced labor, but it also removed a recurring source of downstream billing mistakes.",
+    "Once the handoffs were systemized, the team stopped spending energy babysitting routine project setup."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "slow-follow-up-cost",
+  "title": "The hidden cost of slow follow-up in operational businesses",
+  "category": "Operational Systems",
+  "summary": "How delayed response quietly damages trust, revenue, and control in businesses that rely on speed and execution.",
+  "tags": ["Lead Response", "Workflow", "Revenue Leakage"],
+  "references": [],
+  "sections": [
+    {
+      "heading": "Delay changes buyer behavior",
+      "paragraphs": [
+        "The longer a prospect waits, the more doubt enters the process. Even if they still need help, urgency cools down and a faster competitor looks more organized.",
+        "Speed is not just a convenience metric. It is a trust signal."
+      ]
+    },
+    {
+      "heading": "The cost is not only missed revenue",
+      "paragraphs": [
+        "Slow follow-up also creates secondary damage across admin load, status chasing, and leadership attention."
+      ],
+      "bullets": [
+        "More manual chasing to recover stalled opportunities",
+        "More leadership time spent checking pipeline status",
+        "More inconsistency across staff members",
+        "Lower confidence in reporting"
+      ]
+    },
+    {
+      "heading": "What strong operators do differently",
+      "paragraphs": [
+        "They remove dependence on memory and build workflows that route leads fast, trigger communication consistently, and make it obvious where something stalled."
+      ]
+    }
+  ]
+}

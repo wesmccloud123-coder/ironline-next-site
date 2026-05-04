@@ -1,0 +1,56 @@
+{
+  "slug": "how-to-run-an-operational-audit",
+  "title": "Stop buying software: how to run a high-impact operational audit first",
+  "category": "Systems Strategy",
+  "summary": "Most businesses respond to operational pain by adding headcount or software, but 20% of software budgets are wasted on complexity that a simple process audit would have prevented.",
+  "tags": ["Operational Audit", "Process Improvement", "Systems Strategy", "Workflow Mapping"],
+  "references": [
+    {
+      "label": "Freshworks — Cost of Complexity Report 2025",
+      "source": "Freshworks",
+      "year": 2025,
+      "url": "https://ir.freshworks.com/news/news-details/2025/20-of-Software-Budgets-Wasted-on-Unnecessary-Business-Complexity-Freshworks-Survey-Finds/default.aspx"
+    },
+    {
+      "label": "Hostinger — SaaS Statistics 2024",
+      "source": "Hostinger",
+      "year": 2024,
+      "url": "https://www.hostinger.com/tutorials/saas-statistics"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Why buying a solution before diagnosing the problem makes it worse",
+      "paragraphs": [
+        "In a fast-growth environment, buying a tool is the easiest way to feel like you are solving a problem. This leads to shelfware — software that is paid for but never used. A 2025 Freshworks report found that 20% of software budgets are wasted on unnecessary business complexity. Adding a new tool to a broken process is like putting a faster engine in a car with no steering. It does not go better. It breaks faster.",
+        "When you add software without an audit, you increase the cognitive load on your team. One more password to remember. One more interface to navigate. One more silo where data can hide. An audit is the filter that ensures your capital goes toward the root cause rather than the symptom."
+      ]
+    },
+    {
+      "heading": "The cost of the status quo",
+      "paragraphs": [
+        "The average employee at a growing business now spends close to seven hours per week — nearly a full working day — toggling between applications and searching for information. That context-switching is one of the primary drags on productivity. Your operational audit should start by measuring how many apps a single task requires to complete.",
+        "If your team is jumping between 15 or more different tools to do routine work, you are not just losing time. You are losing focus and accuracy. Every context switch carries a recovery cost before the person is fully back in their work and thinking clearly."
+      ],
+      "bullets": [
+        "7 hours per week lost to tool-switching and fragmented processes",
+        "15+ software solutions used daily by the average knowledge worker",
+        "20% of software spend wasted due to unnecessary complexity (Freshworks, 2025)"
+      ]
+    },
+    {
+      "heading": "The three questions every operational audit should answer",
+      "paragraphs": [
+        "A useful audit does not require a consultant. It requires you to follow a single unit of work — a lead, an order, a project — from start to finish and answer three questions. First: where is data being manually moved? Second: where are people waiting on other people to finish a task? Third: where is the single source of truth for this work?",
+        "In most businesses, 80% of the friction traces back to two or three bottleneck steps. A project might sit in pending for two days not because of a software gap but because the person responsible never received a notification that the previous step was complete. That is a process failure, not a software requirement."
+      ]
+    },
+    {
+      "heading": "When the answer is software — and when it is not",
+      "paragraphs": [
+        "Audit results fall into two categories: process gaps and technical gaps. A process gap — for example, the welcome email gets forgotten — is solved with a checklist or a simple automated rule. A technical gap — inventory does not sync with the website — is solved with integration or custom software.",
+        "Never hire a person to solve a problem that an API could handle at a fraction of the cost. But never buy software to solve a problem that actually requires a clear decision about who owns a task. The audit is what tells you which one you are actually dealing with before any money is spent."
+      ]
+    }
+  ]
+}

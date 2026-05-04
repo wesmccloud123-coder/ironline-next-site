@@ -1,0 +1,17 @@
+{
+  "slug": "lead-response-time-cut",
+  "title": "Lead response time cut from 6 hours to under 12 minutes",
+  "category": "Lead Handling",
+  "summary": "A growing service business was losing deals to faster competitors. Leads came in from 3 channels with no unified tracking and no automatic follow-up — just reps manually checking inboxes.",
+  "tags": ["Automation", "Pipeline Visibility", "Response Speed"],
+  "problem_title": "Response delays and no visibility",
+  "problem": "Average lead response was 6+ hours. No one had clear visibility into which leads were waiting or which had gone cold. The pipeline was managed by memory, not software.",
+  "change_title": "Centralized intake and follow-up",
+  "change": "IronLine built a centralized intake system that routes leads by source, triggers an immediate automated response, and creates a tracked follow-up task within 15 minutes of submission.",
+  "outcome_title": "Faster response and full control",
+  "outcome": "Lead response time dropped to under 12 minutes. Zero leads dropped in the 90 days post-launch. The team went from chasing the pipeline to managing it.",
+  "details": [
+    "This build replaced scattered channel monitoring with a single, reliable intake path the team could trust.",
+    "The biggest gain was not just speed. It was knowing every lead had a next step and an owner."
+  ]
+}
