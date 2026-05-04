@@ -8,7 +8,8 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }) {
-  const cs = getCaseStudyBySlug(params.slug);
+  const { slug } = await params;
+  const cs = getCaseStudyBySlug(slug);
   if (!cs) return {};
   const url = `https://ironline.systems/case-studies/${cs.slug}`;
   return {
@@ -28,8 +29,9 @@ export async function generateMetadata({ params }) {
   };
 }
 
-export default function CaseStudyPage({ params }) {
-  const cs = getCaseStudyBySlug(params.slug);
+export default async function CaseStudyPage({ params }) {
+  const { slug } = await params;
+  const cs = getCaseStudyBySlug(slug);
   if (!cs) notFound();
 
   const url = `https://ironline.systems/case-studies/${cs.slug}`;

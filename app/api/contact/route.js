@@ -1,7 +1,3 @@
-import { Resend } from 'resend';
-
-const resend = new Resend(process.env.RESEND_API_KEY);
-
 export async function POST(request) {
   try {
     const body = await request.json();
@@ -14,29 +10,10 @@ export async function POST(request) {
       );
     }
 
-    const { data, error } = await resend.emails.send({
-      from: 'IronLine Systems <onboarding@resend.dev>',
-      to: ['wesleym@ironline.systems'],
-      replyTo: email,
-      subject: `New Inquiry: ${need || 'General'} — from ${name}`,
-      html: `
-        <h2>New inquiry from IronLine Systems website</h2>
-        <p><strong>Name:</strong> ${name}</p>
-        <p><strong>Company:</strong> ${company || '—'}</p>
-        <p><strong>Email:</strong> ${email}</p>
-        <p><strong>Need:</strong> ${need || '—'}</p>
-        <hr />
-        <p><strong>Message:</strong></p>
-        <p>${message.replace(/\n/g, '<br />')}</p>
-      `,
-    });
+    // TODO: wire up an email provider here (Resend, Nodemailer, Formspree, etc.)
+    console.log('Contact form submission:', { name, company, email, need, message });
 
-    if (error) {
-      console.error('Resend error:', error);
-      return Response.json({ error: error.message }, { status: 500 });
-    }
-
-    return Response.json({ success: true, id: data?.id });
+    return Response.json({ success: true });
   } catch (err) {
     console.error('Contact route error:', err);
     return Response.json({ error: 'Internal server error' }, { status: 500 });

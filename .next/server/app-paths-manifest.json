@@ -1,0 +1,8 @@
+{
+  "/page": "app/page.js",
+  "/portfolio/page": "app/portfolio/page.js",
+  "/insights/page": "app/insights/page.js",
+  "/insights/[slug]/page": "app/insights/[slug]/page.js",
+  "/case-studies/page": "app/case-studies/page.js",
+  "/contact/page": "app/contact/page.js"
+}
